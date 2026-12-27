@@ -1,162 +1,202 @@
-## Hi there 👋
 
-<!--
-**Sachin6535/Sachin6535** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
-::: {align="center"}
 # Hey, I'm Sachin Kumar 👋
 
-### Frontend Developer • Full-Stack Learner • Problem Solver
+### Frontend Developer | Full-Stack Developer | Problem Solver
 
-`<a href="https://git.io/typing-svg">`{=html}
-`<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+clean+and+responsive+web+experiences;Learning+by+building+real+projects;Exploring+the+MERN+stack;Always+curious.+Always+improving." alt="Typing SVG" />`{=html}
-`</a>`{=html}
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Modern+Web+Experiences;Frontend+Developer+%7C+Full+Stack+Learner;Turning+Ideas+Into+Reality;Always+Learning+New+Things" />
 
-```{=html}
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=0ea5e9" />
+
+<a href="https://github.com/YOUR_USERNAME?tab=followers">
+<img src="https://img.shields.io/github/followers/YOUR_USERNAME?style=for-the-badge&logo=github&color=111827"/>
+</a>
+
+</div>
+
+---
+
+## 💻 About Me
+
+```javascript
+const sachin = {
+    name: "Sachin Kumar",
+    role: "Frontend Developer",
+    location: "India 🇮🇳",
+    currentlyLearning: [
+        "JavaScript",
+        "React.js",
+        "Node.js",
+        "MongoDB"
+    ],
+    interests: [
+        "Web Development",
+        "Software Engineering",
+        "Problem Solving"
+    ],
+    goal: "Become a skilled Software Engineer",
+    motto: "Build. Learn. Improve. Repeat."
+};
+```
+
+- 🔭 Building practical web development projects.
+- 🌱 Learning Full Stack Web Development.
+- 💡 Interested in modern UI/UX and software engineering.
+- 🎯 Focused on improving coding and problem-solving skills.
+- 🤝 Open to collaboration and learning opportunities.
+
+---
+
+## ⚡ Tech Stack
+
+### Frontend Development
+
 <p>
-```
-`<a href="https://github.com/YOUR_USERNAME">`{=html}
-`<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=0ea5e9" alt="Profile views" />`{=html}
-`</a>`{=html}
-`<a href="https://github.com/YOUR_USERNAME?tab=followers">`{=html}
-`<img src="https://img.shields.io/github/followers/YOUR_USERNAME?style=for-the-badge&logo=github&color=111827" alt="GitHub followers" />`{=html}
-`</a>`{=html}
-```{=html}
+<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap" />
 </p>
-```
-:::$ whoami
-I'm a developer focused on building useful, responsive, and easy-to-use
-web applications. I enjoy turning ideas into working projects, learning
-how things work behind the scenes, and improving my code one step at a
-time.
-- 🌱 Currently strengthening my skills in JavaScript, React,
-  Node.js, and full-stack development
-- 🛠️ Interested in frontend engineering, backend fundamentals, and
-  practical software projects
-- 🎯 Focused on writing maintainable code and building a strong
-  project portfolio
-- 🤝 Open to learning, collaboration, and beginner-friendly
-  open-source contributions
-- 📍 Based in India
-$ tech-stack
-::: {align="center"}
-**Frontend**
 
-`<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap&theme=dark" alt="Frontend skills" />`{=html}
+### Backend Development
 
-**Backend & Database**
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" />
+</p>
 
-`<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark" alt="Backend and database skills" />`{=html}
+### Tools & Technologies
 
-**Tools**
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+</p>
 
-`<img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" alt="Developer tools" />`{=html}
-:::$ featured-projects
-Replace the sample repository links and descriptions below with your
-actual project details.
+---
+
+## 🚀 Featured Projects
 
 <table>
 <tr>
 <td width="50%">
-<h3>
-🏡 StayNest
-</h3>
-<p>
-A property-listing web application built while learning server-side
-development and database integration.
-</p>
-<p>
-<strong>{=html}Tech:</strong>{=html} Node.js · Express · EJS ·
-MongoDB
-</p>
-<a href="https://github.com/YOUR_USERNAME/StayNest">{=html}View
-repository ↗`</a>`{=html}
+
+### 🏡 StayNest
+
+Property listing web application.
+
+**Tech Stack:**
+- Node.js
+- Express.js
+- EJS
+- MongoDB
+
+<a href="https://github.com/YOUR_USERNAME/StayNest">View Project →</a>
+
 </td>
+
 <td width="50%">
-<h3>
-🎓 Student Management System
-</h3>
-<p>
-A CRUD application for managing student records and practicing backend
-workflows.
-</p>
-<p>
-<strong>{=html}Tech:</strong>{=html} Node.js · Express · EJS ·
-MongoDB
-</p>
-<a href="https://github.com/YOUR_USERNAME/Student-Management-System">{=html}View
-repository ↗`</a>`{=html}
+
+### 🎓 Student Management System
+
+A CRUD application for managing student records.
+
+**Tech Stack:**
+- Node.js
+- Express.js
+- EJS
+- MongoDB
+
+<a href="https://github.com/YOUR_USERNAME/Student-Management-System">View Project →</a>
+
 </td>
 </tr>
+
 <tr>
 <td width="50%">
-<h3>
-💼 Developer Portfolio
-</h3>
-<p>
-A personal space to present projects, skills, and learning progress.
-</p>
-<p>
-<strong>{=html}Tech:</strong>{=html} HTML · CSS · JavaScript
-</p>
-<a href="https://github.com/YOUR_USERNAME/portfolio">{=html}View
-repository ↗`</a>`{=html}
+
+### 💼 Developer Portfolio
+
+Personal portfolio website showcasing skills and projects.
+
+**Tech Stack:**
+- HTML
+- CSS
+- JavaScript
+
+<a href="https://github.com/YOUR_USERNAME/portfolio">View Project →</a>
+
 </td>
+
 <td width="50%">
-<h3>
-✨ More coming soon
-</h3>
-<p>
-I'm continuously building, experimenting, and documenting what I learn.
-</p>
-<a href="https://github.com/YOUR_USERNAME?tab=repositories">{=html}Explore
-all repositories ↗`</a>`{=html}
+
+### ✨ More Projects Coming Soon
+
+Learning, building and exploring new technologies every day.
+
+<a href="https://github.com/YOUR_USERNAME?tab=repositories">Explore Repositories →</a>
+
 </td>
 </tr>
 </table>
-$ github-stats
-::: {align="center"}
-`<a href="https://github.com/YOUR_USERNAME">`{=html}
-`<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub stats" />`{=html}
-`</a>`{=html} `<a href="https://github.com/YOUR_USERNAME">`{=html}
-`<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />`{=html}
-`</a>`{=html}
 
-`<br />`{=html}
+---
 
-`<a href="https://github.com/YOUR_USERNAME">`{=html}
-`<img width="70%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub streak" />`{=html}
-`</a>`{=html}
-:::$ contribution-activity
-::: {align="center"}
-`<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" width="100%" />`{=html}
-:::$ currently-learning
-- Building responsive interfaces and improving UI fundamentals
-- React components, state, and application structure
-- REST APIs and backend development with Node.js and Express
-- MongoDB, SQL, and database design basics
-- Git, GitHub, debugging, and clean project documentation
-$ connect
-::: {align="center"}
-`<a href="https://www.linkedin.com/in/YOUR_LINKEDIN/">`{=html}
-`<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />`{=html}
-`</a>`{=html} `<a href="mailto:YOUR_EMAIL@example.com">`{=html}
-`<img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />`{=html}
-`</a>`{=html} `<a href="https://github.com/YOUR_USERNAME">`{=html}
-`<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />`{=html}
-`</a>`{=html}
+## 📊 GitHub Statistics
 
-`<br />`{=html}`<br />`{=html}
+<div align="center">
 
-*"Build consistently. Learn continuously. Improve every day."*
-:::
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 📈 Contribution Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+
+</div>
+
+---
+
+## 🎯 Currently Learning
+
+- Advanced JavaScript
+- React.js & Component Architecture
+- Node.js & Express.js
+- REST API Development
+- MongoDB & SQL
+- Data Structures & Algorithms
+- Git & GitHub
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/YOUR_LINKEDIN/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="mailto:YOUR_EMAIL@example.com">
+<img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail"/>
+</a>
+
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
+</a>
+
+<br/><br/>
+
+### 💫 "Great things are built one line of code at a time."
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0369A1,100:38BDF8&height=120&section=footer" />
+
+</div>
