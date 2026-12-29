@@ -78,7 +78,7 @@ const sachin = {
 <tr>
 <td width="50%">
 
-### 🏡 StayNest
+### 🏡 Stay.....
 
 Property listing web application.
 
